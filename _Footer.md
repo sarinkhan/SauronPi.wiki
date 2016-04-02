@@ -1,0 +1,1 @@
+See more project logs on Hackaday.io : [Project page on Hackaday.io](https://hackaday.io/project/4699-sauronpi-autonomous-raspi-camera)
