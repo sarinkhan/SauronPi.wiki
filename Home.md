@@ -25,3 +25,5 @@ There is some work to do on software :
 * create a service to listen to a button and to control wifi;
 * create a script for timelapse (done)
 * create a service to listen to the second button and control timelapse
+
+2016-04-04 : Case has been printed, as well as lid, gaskets and openings lids. What is missing now is the camera hole gasket and sun skirt. The electronics support has been also printed, and works well. A few modifications may be done to the camera mount to make it more solid.
