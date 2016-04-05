@@ -26,4 +26,4 @@ There is some work to do on software :
 * create a script for timelapse (done)
 * create a service to listen to the second button and control timelapse
 
-2016-04-04 : Case has been printed, as well as lid, gaskets and openings lids. What is missing now is the camera hole gasket and sun skirt. The electronics support has been also printed, and works well. A few modifications may be done to the camera mount to make it more solid.
+2016-04-04 : Case has been printed, as well as lid, gaskets and openings lids. What is missing now is the camera hole gasket and sun skirt. The electronics support has been also printed, and works well. A few modifications may be done to the camera mount to make it more solid. See : https://hackaday.io/project/4699-sauronpi-autonomous-raspi-camera/log/35212-closing-the-holes
